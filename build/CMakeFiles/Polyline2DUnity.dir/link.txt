@@ -1,0 +1,1 @@
+/usr/bin/g++ -fPIC -g -shared -Wl,-soname,libPolyline2DUnity.so -o libPolyline2DUnity.so CMakeFiles/Polyline2DUnity.dir/src/Polyline2DUnity.cpp.o 

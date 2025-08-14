@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/wangbr/桌面/cpp-line-unity/Polyline2DUnityLib/build",
+  "command": "/usr/bin/g++ -DPolyline2DUnity_EXPORTS -I/home/wangbr/桌面/cpp-line-unity/Polyline2DUnityLib/include -g -std=gnu++17 -fPIC -o CMakeFiles/Polyline2DUnity.dir/src/Polyline2DUnity.cpp.o -c /home/wangbr/桌面/cpp-line-unity/Polyline2DUnityLib/src/Polyline2DUnity.cpp",
+  "file": "/home/wangbr/桌面/cpp-line-unity/Polyline2DUnityLib/src/Polyline2DUnity.cpp",
+  "output": "CMakeFiles/Polyline2DUnity.dir/src/Polyline2DUnity.cpp.o"
+}
+]
